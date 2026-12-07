@@ -1,16 +1,17 @@
-## Hi there 👋
+# Dmytro Laposha
 
-<!--
-**dlaposha/dlaposha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Ukrainian lawyer (Attorney-at-Law, Certificate #000733) and LegalTech developer working on legal practice management, legal calculations, and compliance workflows.
 
-Here are some ideas to get you started:
+## Public Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Legal calculators** — tools for calculations related to military pay and military pensions:
+  - [gz-calculator](https://github.com/dlaposha/gz-calculator)
+  - [pension-calculator](https://github.com/dlaposha/pension-calculator)
+  - [pension-calculator-dovidka](https://github.com/dlaposha/pension-calculator-dovidka)
+- **Legal CRM & AI tools** — [lawyer-crm-pro](https://github.com/dlaposha/lawyer-crm-pro) (CRM system for lawyers with AI integrations) and [SaaS-for-Lawyer](https://github.com/dlaposha/SaaS-for-Lawyer).
+
+## Stack
+
+Python, FastAPI, PostgreSQL, TypeScript, React, Docker.
+
+Ukraine · d.laposha@gmail.com
